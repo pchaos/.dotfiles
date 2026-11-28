@@ -7,3 +7,6 @@ others/** filter=git-crypt diff=git-crypt
 pve/** filter=git-crypt diff=git-crypt
 pypi/** filter=git-crypt diff=git-crypt
 root/** filter=git-crypt diff=git-crypt
+# Windows PowerShell 脚本: 固定 CRLF, 避免 core.autocrlf=input 把 CRLF 转成 LF
+# 导致重新 checkout 后与远端 tesnus 不一致
+others/zhitaiSSD/win11-ysx/**/*.ps1 text eol=crlf
