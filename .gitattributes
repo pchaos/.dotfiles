@@ -10,3 +10,5 @@ root/** filter=git-crypt diff=git-crypt
 # Windows PowerShell 脚本: 固定 CRLF, 避免 core.autocrlf=input 把 CRLF 转成 LF
 # 导致重新 checkout 后与远端 tesnus 不一致
 others/zhitaiSSD/win11-ysx/**/*.ps1 text eol=crlf
+# 批处理同样必须 CRLF(cmd.exe 对 LF 的 goto/label 会失效)
+others/zhitaiSSD/win11-ysx/**/*.cmd text eol=crlf

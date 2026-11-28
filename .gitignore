@@ -182,3 +182,7 @@ bash/.hermes/models_dev_cache.json
 
 # Neo 抓包时序快照 (运行时生成)
 bash/.neo/schemas/.history/
+
+# singbox: 二进制与大体积运行产物不入库 (见 others/zhitaiSSD/win11-ysx/README.md)
+others/zhitaiSSD/win11-ysx/singbox/bin/
+others/zhitaiSSD/win11-ysx/singbox/var/
