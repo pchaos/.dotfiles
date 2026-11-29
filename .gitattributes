@@ -7,8 +7,11 @@ others/** filter=git-crypt diff=git-crypt
 pve/** filter=git-crypt diff=git-crypt
 pypi/** filter=git-crypt diff=git-crypt
 root/** filter=git-crypt diff=git-crypt
-# Windows PowerShell 脚本: 固定 CRLF, 避免 core.autocrlf=input 把 CRLF 转成 LF
-# 导致重新 checkout 后与远端 tesnus 不一致
-others/zhitaiSSD/win11-ysx/**/*.ps1 text eol=crlf
-# 批处理同样必须 CRLF(cmd.exe 对 LF 的 goto/label 会失效)
-others/zhitaiSSD/win11-ysx/**/*.cmd text eol=crlf
+# Windows 脚本必须保持 CRLF + UTF-8 BOM(PS 5.1 无 BOM 会中文乱码, cmd.exe 对 LF 的 label 解析失败)。
+# 这里必须用 -text 而不是 text eol=crlf: 本目录整体加 git-crypt 加密,
+# eol 转换作用在**加密后的密文**上, 会把密文里的 0x0D 0x0A 削成 0x0A,
+# 导致 HMAC 校验失败(git checkout / git archive 报 "encrypted file has been tampered with")。
+# -text 让 git 完全不碰换行, 工作区字节原样入库, CRLF 反而更有保障。
+others/zhitaiSSD/win11-ysx/**/*.ps1 -text
+others/zhitaiSSD/win11-ysx/**/*.cmd -text
+others/zhitaiSSD/win11-ysx/**/*.bat -text
