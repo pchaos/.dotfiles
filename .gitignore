@@ -15,6 +15,7 @@
 *.warp.csv
 oldip_hosts.txt
 massif.out.*
+bash/.ssh/config_dynamic
 
 # ── Cargo 缓存 ──
 .crates.toml
