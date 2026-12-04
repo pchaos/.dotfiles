@@ -66,6 +66,7 @@ bash/.config/opencode/backups/
 bash/.config/opencode/.codegraph
 bash/.config/opencode/.omo/
 bash/.config/opencode/.sisyphus/
+bash/.config/opencode/oh-my-openagent/native-nudge.json
 bash/.config/opencode/package-lock.json
 bash/.config/opencode/skills/nvim_editor/__pycache__/
 bash/.config/opencode/skills/nvim_editor/nvim_editor.egg-info/
