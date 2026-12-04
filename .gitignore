@@ -94,6 +94,9 @@ bash/.hermes/*.lock
 bash/.hermes/memories/*.lock
 bash/.hermes/shared/*.lock
 
+# omp 运行时锁文件 (运行时动态生成，不应提交)
+bash/.omp/**/*.lock
+
 # 远程主机目录
 others/zhitaiSSD/hyper-v/ubuntu22.04/.hermes/
 others/zhitaiSSD/hyper-v/ubuntu22.04/.ssh/
